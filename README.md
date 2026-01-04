@@ -1,0 +1,1 @@
+A activeMQ producer and consumer with queue/point-to-point mode spring boot application:

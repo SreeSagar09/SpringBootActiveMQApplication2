@@ -1,0 +1,21 @@
+A activeMQ producer and consumer with queue/point-to-point mode spring boot application:
+Programs:
+* SpringBootActiveMQApplication2Application.java
+* AppController.java
+* ActiveMQMessageConsumerService.java
+* ActiveMQMessageConsumerServiceImpl.java
+* ActiveMQMessageProducerService.java
+* ActiveMQMessageProducerServiceImpl.java
+Notes:
+* In queue mode, single consumer can receive the message, even if multiple consumers are present.
+* By default activeMQ is queue mode.
+* We can change by using property 'spring.jms.pub-sub-domain'.
+* For queue model configure 'spring.jms.pub-sub-domain' property to 'false'.
+Output:
+Web console url: http://localhost:8161/
+
+Hai, this is sree sagar -1[method-2]
+Hai, this is sree sagar -2[method-1]
+Hai, this is sree sagar -3[method-3]
+Hai, this is sree sagar -4[method-2]
+Hai, this is sree sagar -5[method-1]
